@@ -1,57 +1,27 @@
-# frontend-mobile
+<p align="center">
+  <img src=".github/logo.svg" width="480" alt="Lista de Tarefas">
+</p>
 
-Projeto mobile com Expo.
+# Lista de Tarefas
 
-## Requisitos
+App mobile de lista de tarefas que consome uma API REST: criar, editar, concluir e remover tarefas, com estados de carregamento, lista vazia e erro.
 
-- Node.js instalado (recomendado: versão LTS)
-- npm instalado
-- Celular com Expo Go (opcional, para testar no aparelho)
+## Stack
 
-## Instalação
+- React Native com Expo e TypeScript
 
-Na pasta do projeto, rode:
+## Arquitetura
 
-```bash
-npm install
-```
+- `src/components`: formulário, lista, item, cabeçalho e rodapé
+- `src/hooks/useTasks.ts`: estado das tarefas
+- `src/service/taskApi.ts`: chamadas à API
+- `src/styles` e `src/types`: tema e tipos
 
-## Executar o projeto
+## Comandos
 
-Inicie o servidor do Expo:
-
-```bash
-npm start
-```
-
-Depois escolha uma das opções abaixo.
-
-### Android
-
-```bash
-npm run android
-```
-
-### iOS
-
-```bash
-npm run ios
-```
-
-### Web
-
-```bash
-npm run web
-```
-
-## Abrir no celular
-
-- Instale o app **Expo Go** no celular.
-- Com o projeto rodando (`npm start`), escaneie o QR Code.
-- O celular e o computador devem estar na mesma rede Wi-Fi.
-
-## Dicas rápidas (se der erro)
-
-- Se algo falhar, pare o terminal e rode de novo `npm install`.
-- Depois execute novamente `npm start`.
-- Se a porta estiver ocupada, feche outros processos do Expo e tente de novo.
+| Comando | Para que serve |
+| :-- | :-- |
+| `npm install` | instala as dependências |
+| `npm start` | inicia o Expo (abra no Expo Go pelo QR Code) |
+| `npm run android` | abre no emulador Android |
+| `npm run web` | abre no navegador |
